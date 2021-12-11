@@ -15,9 +15,11 @@ Same outlines as in RGI6 (with a few differences not in GLIMS)
 | src_date_min  | 1968                              | 2004    | 2006  | 2006  | 1943     | 2001              |
 | src_date_max  | 1999                              | 2006    | 2006  | 2006  | 2001     | 2001              |
 
-![image](https://user-images.githubusercontent.com/10050469/145687120-b73a807c-4a86-493a-b138-add42d3c8cfd.png)
+![image](https://user-images.githubusercontent.com/10050469/145688022-4af77b5a-8282-4189-9364-384e55ea72eb.png)
 
-The old outlines are all from the Fountain inventories which are based on topo maps.
+The old outlines are all from the Fountain inventories which are based on topo maps:
+
+![image](https://user-images.githubusercontent.com/10050469/145688029-bf952392-af83-4933-869a-005a3e2eb3bb.png)
 
 ## Known issues in 7a
 
