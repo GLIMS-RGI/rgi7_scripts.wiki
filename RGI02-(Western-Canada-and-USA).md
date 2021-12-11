@@ -13,8 +13,7 @@ Same outlines as in RGI6 (with a few differences not in GLIMS)
 | src_date_min  | 1968                              | 2004    | 2006  | 2006  | 1943     | 2001              |
 | src_date_max  | 1999                              | 2006    | 2006  | 2006  | 2001     | 2001              |
 
-
-![image](https://user-images.githubusercontent.com/10050469/145687110-9e4462d1-e5bf-4569-8987-66a467b5a7ac.png)
+![image](https://user-images.githubusercontent.com/10050469/145687630-c7d718dd-58d1-44a5-9b1f-b52fec4a9fc4.png)
 
 ![image](https://user-images.githubusercontent.com/10050469/145687120-b73a807c-4a86-493a-b138-add42d3c8cfd.png)
 
