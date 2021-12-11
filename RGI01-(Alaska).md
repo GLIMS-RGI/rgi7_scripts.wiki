@@ -1,10 +1,11 @@
 ## Outlines
 
-Same as RGI6.
+Same outlines as in RGI6.
 
 | subm_id       | 624                                                                                       | 747                                                                                       |
 |:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|
 | N             | 27104                                                                                     | 2                                                                                         |
+| A             | 86717.5                                                                                   | 5.9                                                                                       |
 | analysts      | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley |
 | submitters    | Cogley                                                                                    | Bolch                                                                                     |
 | release_date  | 2015                                                                                      | 2021                                                                                      |
