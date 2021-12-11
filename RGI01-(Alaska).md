@@ -15,7 +15,7 @@ Same outlines as in RGI6.
 | src_date_min  | 2000                                                                                      | 2010                                                                                      |
 | src_date_max  | 2011                                                                                      | 2010                                                                                      |
 
-![image](https://user-images.githubusercontent.com/10050469/145678447-7a73e6ee-cc82-41d7-a55c-5b0a10c939a2.png)
+![image](https://user-images.githubusercontent.com/10050469/145688009-b7da2648-75d6-46a8-aa7d-526d8a6573a2.png)
 
 ## Known issues in 7a
 
