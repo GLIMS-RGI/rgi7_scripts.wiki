@@ -2,6 +2,8 @@
 
 Same outlines as in RGI6.
 
+![image](https://user-images.githubusercontent.com/10050469/145687614-aad4ae7a-3def-4da0-b61b-3a28894db2f5.png)
+
 | subm_id       | 624                                                                                       | 747                                                                                       |
 |:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|
 | N             | 27104                                                                                     | 2                                                                                         |
@@ -12,8 +14,6 @@ Same outlines as in RGI6.
 | src_date_mode | 2010                                                                                      | 2010                                                                                      |
 | src_date_min  | 2000                                                                                      | 2010                                                                                      |
 | src_date_max  | 2011                                                                                      | 2010                                                                                      |
-
-![image](https://user-images.githubusercontent.com/10050469/145687614-aad4ae7a-3def-4da0-b61b-3a28894db2f5.png)
 
 ![image](https://user-images.githubusercontent.com/10050469/145678447-7a73e6ee-cc82-41d7-a55c-5b0a10c939a2.png)
 
