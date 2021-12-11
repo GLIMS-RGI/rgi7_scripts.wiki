@@ -1,0 +1,28 @@
+## Outlines
+
+Same outlines as in RGI6, except for Jan Mayen.
+
+![image](https://user-images.githubusercontent.com/10050469/145692919-0f3e090b-edea-4130-ba55-4e77fba2a1d6.png)
+
+| subm_id       | 563          | 720   |
+|:--------------|:-------------|:------|
+| N             | 1583         | 84    |
+| A             | 33841.4      | 117.5 |
+| analysts      | Koenig, Nuth | Paul  |
+| submitters    | Koenig       | Paul  |
+| release_date  | 2012         | 2021  |
+| src_date_mode | 2008         | 2002  |
+| src_date_min  | 2000         | 2002  |
+| src_date_max  | 2010         | 2002  |
+
+![image](https://user-images.githubusercontent.com/10050469/145692939-fff3894d-c7bc-4d67-a347-82af638c18ba.png)
+
+## Known issues in 7a
+
+- [x] There are a few outlines more in RGI7a than RGI6, but I don't think this is actually a problem: https://github.com/GLIMS-RGI/glims_issue_tracker/issues/7
+
+## Links
+
+- data: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_tar/RGI07.tar.gz
+- all GLIMS inventories: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi07_inventories.tar.gz
+- executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/RGI07.ipynb?flush_cache=true
