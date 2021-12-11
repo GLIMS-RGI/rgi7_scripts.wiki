@@ -15,6 +15,8 @@ Several updates to RGI6.
 
 ![image](https://user-images.githubusercontent.com/10050469/145687704-0b256fe8-9330-4c20-a9c3-1e3c120c9adf.png)
 
+590 is RGI6. The other outlines are updates (723, 728), and 635 are seven glaciers on Melville Island (RGI6 outlines there are not available in GLIMS)
+
 ![image](https://user-images.githubusercontent.com/10050469/145687709-05adfbdf-a62b-482c-bdf5-13937697ebd6.png)
 
 ## Known issues in 7a
