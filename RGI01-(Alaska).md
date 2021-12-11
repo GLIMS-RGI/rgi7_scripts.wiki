@@ -1,14 +1,28 @@
+## Outlines
+
 Same as RGI6.
 
-- GLIMS Subm ID: 624. N=27106. Beedle, Matthew; Berthier, Etienne; Bolch, Tobias; Burgess, Evan; Cogley, Graham; Forster, Richard; Giffen, Bruce A.; Hall, Dorothy K.; Kienholz, Christian; LeBris, Raymond; Manley, William
+| subm_id       | 624                                                                                       | 747                                                                                       |
+|:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|
+| N             | 27104                                                                                     | 2                                                                                         |
+| analysts      | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley |
+| submitters    | Cogley                                                                                    | Bolch                                                                                     |
+| release_date  | 2015                                                                                      | 2021                                                                                      |
+| src_date_mode | 2010                                                                                      | 2010                                                                                      |
+| src_date_min  | 2000                                                                                      | 2010                                                                                      |
+| src_date_max  | 2011                                                                                      | 2010                                                                                      |
 
-![image](https://user-images.githubusercontent.com/10050469/144572351-0b0c430b-dcd1-48fd-8037-943cd667b2b9.png)
+![image](https://user-images.githubusercontent.com/10050469/145678435-bbac6345-8d8e-4316-abca-ef74dac4ec11.png)
 
-**Known issues in 7a:**
+![image](https://user-images.githubusercontent.com/10050469/145678447-7a73e6ee-cc82-41d7-a55c-5b0a10c939a2.png)
 
-- two outlines (multipolygon) are [wrongly merged](https://github.com/GLIMS-RGI/glims_issue_tracker/issues/5) in GLIMS (i.e. this needs a fix in GLIMS itself). -> This is now replaced by a new issue. Trello card: https://trello.com/c/9yUMSONP/186-new-missing-geometry-in-alaska
+## Known issues in 7a
 
-**Links**:
+- [x] two outlines (multipolygon) are [wrongly merged](https://github.com/GLIMS-RGI/glims_issue_tracker/issues/5) in GLIMS 
+- [ ] In the correction process another outline disappeared. Trello card: https://trello.com/c/9yUMSONP/186-new-missing-geometry-in-alaska
+
+## Links
+
 - data: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_tar/RGI01.tar.gz
 - all GLIMS inventories: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi01_inventories.tar.gz
 - executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/RGI01.ipynb?flush_cache=true
