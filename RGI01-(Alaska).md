@@ -13,7 +13,7 @@ Same outlines as in RGI6.
 | src_date_min  | 2000                                                                                      | 2010                                                                                      |
 | src_date_max  | 2011                                                                                      | 2010                                                                                      |
 
-![image](https://user-images.githubusercontent.com/10050469/145678435-bbac6345-8d8e-4316-abca-ef74dac4ec11.png)
+![image](https://user-images.githubusercontent.com/10050469/145686919-7859e679-dc6f-4bd6-9cf8-7278c67006fd.png)
 
 ![image](https://user-images.githubusercontent.com/10050469/145678447-7a73e6ee-cc82-41d7-a55c-5b0a10c939a2.png)
 
