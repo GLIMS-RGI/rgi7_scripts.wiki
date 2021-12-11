@@ -2,6 +2,8 @@
 
 Several updates to RGI6. 
 
+![image](https://user-images.githubusercontent.com/10050469/145687704-0b256fe8-9330-4c20-a9c3-1e3c120c9adf.png)
+
 | subm_id       | 635                               | 723                  | 728                                        | 590                                                                                                     |
 |:--------------|:----------------------------------|:---------------------|:-------------------------------------------|:--------------------------------------------------------------------------------------------------------|
 | N             | 7                                 | 2583                 | 1968                                       | 4541                                                                                                    |
@@ -12,8 +14,6 @@ Several updates to RGI6.
 | src_date_mode | 1988                              | 1999                 | 1999                                       | 1999                                                                                                    |
 | src_date_min  | 1988                              | 1999                 | 1999                                       | 1999                                                                                                    |
 | src_date_max  | 1988                              | 2019                 | 2002                                       | 1999                                                                                                    |
-
-![image](https://user-images.githubusercontent.com/10050469/145687704-0b256fe8-9330-4c20-a9c3-1e3c120c9adf.png)
 
 590 is RGI6. The other outlines are updates (723, 728), and 635 are seven glaciers on Melville Island (RGI6 outlines there are not available in GLIMS)
 
