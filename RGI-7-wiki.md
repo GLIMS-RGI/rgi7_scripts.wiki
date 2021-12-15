@@ -1,3 +1,7 @@
-This pages summarizes the RGI7 workflow and the changes to previous RGI versions.
+This wiki summarizes the RGI7 workflow for each RGI region and the changes to RGI6.
+
+Visit the pages on the right -> for each individual RGI region.
+
+
 
  
