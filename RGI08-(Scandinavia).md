@@ -2,7 +2,7 @@
 
 Same outlines as in RGI6. **Note: there exists other outlines for a region in Northern Norway (Leigh, Andreassen). We don't use them yet.**
 
-![image](https://user-images.githubusercontent.com/10050469/145692919-0f3e090b-edea-4130-ba55-4e77fba2a1d6.png)
+![image](https://user-images.githubusercontent.com/10050469/146198148-72b16c12-1435-4164-bbfd-363072358ff7.png)
 
 | subm_id       | 362     | 363     | 364     | 365     | 611                  |
 |:--------------|:--------|:--------|:--------|:--------|:---------------------|
