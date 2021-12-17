@@ -1,6 +1,6 @@
 ## Outlines
 
-Update for Caucasus, Turkey and Middle-East as in RGI6.
+We use GAMDAM v2 everywhere.
 
 ![image](https://user-images.githubusercontent.com/10050469/146615516-36d67b20-6135-4d61-b89e-3cfb36c0b06c.png)
 
