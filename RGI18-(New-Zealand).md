@@ -2,7 +2,7 @@
 
 New inventory for the entire region.
 
-![image](https://user-images.githubusercontent.com/10050469/146621792-0cfe9cf0-38b1-473d-98aa-8ade57fbd198.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI18/isrgi6_map.png)
 
 | subm_id       | 749                    |
 |:--------------|:-----------------------|
@@ -16,7 +16,10 @@ New inventory for the entire region.
 | src_date_min  | 2000                   |
 | src_date_max  | 2002                   |
 
-![image](https://user-images.githubusercontent.com/10050469/146621804-801211c2-36d4-4fb3-a54c-b61742d06543.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI18/inventory_map.png)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI18/date_hist.png)
+
 
 ## Known issues in 7a
 
