@@ -1,13 +1,13 @@
 ## Outlines
 
-Update for Caucasus, Turkey and Middle-East as in RGI6.
+Update for Caucasus. Turkey and Middle-East as in RGI6.
 
-![image](https://user-images.githubusercontent.com/10050469/146206073-9c6e5412-122c-4374-b097-42abea41683b.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI12/isrgi6_map.png)
 
 | subm_id       | 724              | 588                  | 662      |
 |:--------------|:-----------------|:---------------------|:---------|
-| N             | 2185             | 484                  | 51       |
-| A             | 1381.3           | 40.3                 | 11.5     |
+| N             | 2182             | 203                  | 46       |
+| A             | 1381.3           | 39.3                 | 11.5     |
 | analysts      | Tielidze         | Ashkan, Karimi, Sara | Sarikaya |
 | submitters    | Tielidze         | Karimi               | Sarikaya |
 | release_date  | 2020             | 2015                 | 2017     |
@@ -16,7 +16,9 @@ Update for Caucasus, Turkey and Middle-East as in RGI6.
 | src_date_min  | 1999             | 2011                 | 2004     |
 | src_date_max  | 2002             | 2011                 | 2011     |
 
-![image](https://user-images.githubusercontent.com/10050469/146206144-ead6c83b-4294-4c41-86ad-fd362230dbb8.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI12/inventory_map.png)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI12/date_hist.png)
 
 ## Known issues in 7a
 
