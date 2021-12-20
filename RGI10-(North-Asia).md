@@ -2,7 +2,8 @@
 
 Several updates to RGI6. 
 
-![image](https://user-images.githubusercontent.com/10050469/146694529-94c647b9-95cb-4f19-87ad-6d5a885dd306.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/isrgi6_map.png)
+
 | subm_id       | 636                                                                    | 698    | 726        | 743                           |
 |:--------------|:-----------------------------------------------------------------------|:-------|:-----------|:------------------------------|
 | N             | 1646                                                                   | 2984   | 12         | 2471                          |
@@ -15,20 +16,23 @@ Several updates to RGI6.
 | src_date_min  | 1999                                                                   | 1996   | 1999       | 2000                          |
 | src_date_max  | 2013                                                                   | 2008   | 2000       | 2016                          |
 
+
 - 636 is RGI6
 - 698 is GAMDAMv2 - we use it
 - 726 is a mapping of a few remaining nominal glaciers on three De Long Islands
 - 743 is an update of the Barr inventory for Kamchatka
 
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/inventory_map.png)
+
 We also removed nominal glaciers on Wrangel Island - there does not seem to be glaciers there.
 
-![image](https://user-images.githubusercontent.com/10050469/146694542-8d26bd2d-b1ba-4978-9d0e-4add8caef2fe.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/date_hist.png)
 
 ## Known issues in 7a
 
 - possibly some small glaciers in the Sayan Mountains may not have been mapped in GAMDAM v2, but its hard to tell. 
 - similarly, southern Kamchatka has a few outlines which are not in 743
-- [ ] GAMDAM v2 needs a reingest in GLIMS: https://github.com/GLIMS-RGI/rgi7_scripts/issues/3
+- [ ] GAMDAM v2 needs to be ingest in GLIMS again: https://github.com/GLIMS-RGI/rgi7_scripts/issues/3
 
 ## Links
 
