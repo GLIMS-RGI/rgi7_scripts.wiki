@@ -2,7 +2,7 @@
 
 Same outlines as in RGI6.
 
-![image](https://user-images.githubusercontent.com/10050469/145687614-aad4ae7a-3def-4da0-b61b-3a28894db2f5.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/inventory_map.png)
 
 | subm_id       | 589                                                                                                     | 745                                                                                                     |
 |:--------------|:--------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------|
