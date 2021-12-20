@@ -2,7 +2,7 @@
 
 We use GAMDAM v2 everywhere.
 
-![image](https://user-images.githubusercontent.com/10050469/146616247-5780344c-8254-47cc-a08c-c7cd1a28f94a.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/isrgi6_map.png)
 
 | subm_id       | 698     |
 |:--------------|:--------|
@@ -11,11 +11,14 @@ We use GAMDAM v2 everywhere.
 | analysts      | Sakai   |
 | submitters    | Sakai   |
 | release_date  | 2018    |
+| geog_area     | Asia    |
 | src_date_mode | 2005    |
 | src_date_min  | 1989    |
 | src_date_max  | 2013    |
 
-![image](https://user-images.githubusercontent.com/10050469/146616263-f50f71e8-b2b2-4e4e-a45e-43bbbf06e1f6.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/inventory_map.png)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/date_hist.png)
 
 ## Known issues in 7a
 
