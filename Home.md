@@ -2,6 +2,9 @@
 
 You will find a detailed description of each region and links to the files / script on the table of contents on the right of this page.
 
+![image](https://user-images.githubusercontent.com/10050469/146846864-5481d633-e7ca-4fdb-b0d5-ff5708142a8b.png)
+
+
 ## Selection workflow
 
 Each RGI region has one scrip (a jupyter notebook) which realizes the following steps:
