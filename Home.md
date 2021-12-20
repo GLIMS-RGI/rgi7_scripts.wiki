@@ -1,5 +1,7 @@
 **This wiki summarizes the RGI7 outline selection workflow for each RGI region**
 
+You will find a detailed description of each region and links to the files / script on the table of contents on the right of this page.
+
 ## Selection workflow
 
 Each RGI region has one scrip (a jupyter notebook) which realizes the following steps:
@@ -20,7 +22,7 @@ If you found a problem in one of the alpha files or would like to make a suggest
 
 ### Solve issues in the RGI7 alpha region files
 
-The RGI7 alpha files are created via python scripts. You will find the scripts in the [workflow](workflow) folder. They are usually quite simple. Solving an issue in the RGI7 alpha files might entail the following steps:
+The RGI7 alpha files are created via python scripts. You will find the scripts in the workflow folder. They are usually quite simple. Solving an issue in the RGI7 alpha files might entail the following steps:
 - if the outlines to change / add / delete are already in GLIMS, suggest a change in the region scripts
 - if the outlines are in GLIMS but are wrong / strange, it might hint at a problem at the preprocessing scripts, or in GLIMS itself.
 - if outlines need to be replaced or changed and are *not* in GLIMS, please discuss this with us first. Since all RGI outlines need to be fed to GLIMS before being available for the RGI, we have to consider time constraints as well
