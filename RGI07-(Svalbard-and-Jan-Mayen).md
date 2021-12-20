@@ -23,7 +23,7 @@ Same outlines as in RGI6, except for Jan Mayen.
 ## Known issues in 7a
 
 - [x] There are a few outlines more in RGI7a than RGI6, but I don't think this is actually a problem: https://github.com/GLIMS-RGI/glims_issue_tracker/issues/7
-- [ ] some orphan rock outcrops, also not a big deal.
+- [x] some orphan rock outcrops, also not a big deal.
 
 ## Links
 
