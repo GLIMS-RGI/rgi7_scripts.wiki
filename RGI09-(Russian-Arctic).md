@@ -2,7 +2,7 @@
 
 Same outlines as in RGI6.
 
-![image](https://user-images.githubusercontent.com/10050469/146202061-8e9f33e6-15ca-4c52-a61f-d9ecf6186f99.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/isrgi6_map.png)
 
 | subm_id       | 567                             |
 |:--------------|:--------------------------------|
@@ -16,7 +16,9 @@ Same outlines as in RGI6.
 | src_date_min  | 2000                            |
 | src_date_max  | 2010                            |
 
-![image](https://user-images.githubusercontent.com/10050469/146202137-6d167e32-ec3c-4758-a127-8ce1f6b7114c.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/inventory_map.png)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/date_hist.png)
 
 ## Known issues in 7a
 
