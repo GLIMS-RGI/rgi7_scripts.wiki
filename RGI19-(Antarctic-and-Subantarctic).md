@@ -1,8 +1,8 @@
 ## Outlines
 
-No change to RGI6
+No change to RGI6.
 
-![image](https://user-images.githubusercontent.com/10050469/146617758-7c22ac9e-f6f5-4e3a-aa2a-d42a330e7847.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI19/isrgi6_map.png)
 
 | subm_id       | 585                                                                    |
 |:--------------|:-----------------------------------------------------------------------|
@@ -16,7 +16,10 @@ No change to RGI6
 | src_date_min  | 1956                                                                   |
 | src_date_max  | 2005                                                                   |
 
-![image](https://user-images.githubusercontent.com/10050469/146617772-188041b5-c4b6-4208-b372-9030540595a2.png)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI19/inventory_map.png)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI19/date_hist.png)
 
 ## Known issues in 7a
 
