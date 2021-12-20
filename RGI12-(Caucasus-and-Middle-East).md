@@ -2,7 +2,7 @@
 
 Update for Caucasus. Turkey and Middle-East as in RGI6.
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI12/isrgi6_map.png?)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI12/isrgi6_map.png)
 
 | subm_id       | 724              | 588                  | 662      |
 |:--------------|:-----------------|:---------------------|:---------|
