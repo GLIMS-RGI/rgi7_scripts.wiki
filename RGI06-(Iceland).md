@@ -17,9 +17,9 @@ Same outlines as in RGI6.
 | src_date_max  | 2004                                                                   | 1999       | 2004       | 2000       | 2000       |
 
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/inventory_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI06/inventory_map.png)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI06/date_hist.png)
 
 ## Known issues in 7a
 
