@@ -29,3 +29,7 @@ We use GAMDAM v2 everywhere.
 - data: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_tar/RGI15.tar.gz
 - all GLIMS inventories: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi15_inventories.tar.gz
 - executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/RGI15.ipynb?flush_cache=true
+
+## Reviewed by
+
+- 
