@@ -2,9 +2,9 @@
 
 You will find a detailed description of each region and links to the files / script on the table of contents on the right of this page.
 
-![image](https://user-images.githubusercontent.com/10050469/146846864-5481d633-e7ca-4fdb-b0d5-ff5708142a8b.png)
-
 **Important!** These data and numbers are **preliminary**, they WILL change during the review process.
+
+![image](https://user-images.githubusercontent.com/10050469/146846864-5481d633-e7ca-4fdb-b0d5-ff5708142a8b.png)
 
 | O1Region   |   Area RGI6 |   Area RGI7a |   Diff A (%) |   N RGI6 |   N RGI7a |   Diff N (%) |
 |:-----------|------------:|-------------:|-------------:|---------:|----------:|-------------:|
@@ -29,27 +29,15 @@ You will find a detailed description of each region and links to the files / scr
 | 19         |      132867 |       132870 |          0   |     2752 |      2752 |          0   |
 | Global     |      746092 |       749148 |          0.4 |   216502 |    256766 |         18.6 |
 
-## Selection workflow
+## RGI generation workflow
 
-Each RGI region has one scrip (a jupyter notebook) which realizes the following steps:
-1. read ALL candidate outlines out of GLIMS (see [preprocessing](https://github.com/GLIMS-RGI/rgi7_scripts#01-pre-processing-workflow))
-2. summarize the content (number of different inventories / submissions to GLIMS)
-3. select the inventories to use. This can be either trivial (one inventory per region or subregion) or more complex, where selected inventories are used only for a specific domain. In the later case, we may use external polygons (drawn in a GIS software and stored as a shapefile) to help this process.
-4. do simple sanity checks and plot the data for documentation in this wiki
-5. do more complete quality checks by comparing the generated data to the reference inventory (e.g. RGI6 where the outlines did not change and, when possible, the original inventory that was submitted to GLIMS). This is necessary because GLIMS ingest code had issues in the past and cannot guarantee a 1 to 1 equivalence to the original inventory.
+Each RGI region is created in one script (a Jupyter Notebook). All regions contain more or less the same steps, which can be briefly described as such:
+1. **Read ALL outlines** out of GLIMS (see [preprocessing](https://github.com/GLIMS-RGI/rgi7_scripts#01-pre-processing-workflow) for more details about how we fetch GLIMS data). These outlines are already cropped to the region of interest.
+2. We provide an **overview of the content**: this is a list of the different inventories  and submissions to GLIMS, with information about total area covered and who submitted and generated the outlines. Since this information is often not enough, what we do next is to store each inventory in a separate file for manual checks in qGIS.
+3. **Outline selection.** Here we based our decisions based on recommendations from the community (for example, the consensus is that GAMDAM v2 is the best inventory for HMA) or, when these recommendations were not applicable (e.g. for RGI17), we fall back to reproducing RGI6. The outline selection in practice can be either trivial (one inventory per region or subregion, no overlap) or more complex (inventories overlap). In the latter case, we use additional region polygons (drawn in qGIS and stored as a shapefile) to help the process of a specific inventory for a subregion and then discard the others.
+4. **Sanity checks and plots**: this is mostly to write the documentation in this wiki - the plots and tables are then copied in here.
+5. **Quantitative quality checks**: we comparing the generated data to the reference inventores: e.g. RGI6 where the outlines did not change and, when possible, the original inventory that was submitted to GLIMS. This step is necessary because several things can go wrong either in the GLIMS ingest procedure, our in our preprocessing workflow. We can almost never guarantee a 1 to 1 equivalence to the original inventory, but we try. When we do not succeed, we [open an issue](https://github.com/GLIMS-RGI/rgi7_scripts/issues) about the problem.
 
-## Contribute to the review process of RGI7 alpha
+## How to contribute
 
-"RGI7 alpha" files contain the current "best choice" out of the GLIMS database for each RGI region. 
-If reviewed positively, this files will enter the "beta" phase (attributes) and eventually become RGI version 7.
-
-### Submit issues in the RGI7 alpha region files
-
-If you found a problem in one of the alpha files or would like to make a suggestion of change, start a new discussion in: https://github.com/GLIMS-RGI/rgi7_scripts/issues. We will do our best to address it. If possible, please suggest a way to address the issue, for example by pointing to the GLIMS outlines we should use instead.
-
-### Solve issues in the RGI7 alpha region files
-
-The RGI7 alpha files are created via python scripts. You will find the scripts in the workflow folder. They are usually quite simple. Solving an issue in the RGI7 alpha files might entail the following steps:
-- if the outlines to change / add / delete are already in GLIMS, suggest a change in the region scripts
-- if the outlines are in GLIMS but are wrong / strange, it might hint at a problem at the preprocessing scripts, or in GLIMS itself.
-- if outlines need to be replaced or changed and are *not* in GLIMS, please discuss this with us first. Since all RGI outlines need to be fed to GLIMS before being available for the RGI, we have to consider time constraints as well
+See ...
