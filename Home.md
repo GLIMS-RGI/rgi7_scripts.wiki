@@ -2,7 +2,11 @@
 
 You will find a detailed description of each region and links to the files / script on the table of contents on the right of this page.
 
-**Important!** These data and numbers are **preliminary**, they WILL change during the review process.
+**Important!** These data and numbers are **preliminary**, they WILL change during the review process. 
+
+Notes for specific regions: 
+- RGI04: a region wide inventory is currently being finalized by Frank Paul and colleagues, and will be submitted in January
+- RGI17: the national inventories selected by the community are not compatible at the Chile / Argentina border. As it, we can't use them for RGI7. If you have time to work on this problem, please let us know!
 
 ![image](https://user-images.githubusercontent.com/10050469/146846864-5481d633-e7ca-4fdb-b0d5-ff5708142a8b.png)
 
