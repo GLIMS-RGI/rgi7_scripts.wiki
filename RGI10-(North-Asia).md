@@ -39,3 +39,7 @@ We also removed nominal glaciers on Wrangel Island - there does not seem to be g
 - data: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_tar/RGI10.tar.gz
 - all GLIMS inventories: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi10_inventories.tar.gz
 - executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/RGI10.ipynb?flush_cache=true
+
+## Reviewed by
+
+- 
