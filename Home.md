@@ -4,9 +4,13 @@ You will find a detailed description of each region and links to the files / scr
 
 **Important!** These data and numbers are **preliminary**, they **WILL** change during the review process. 
 
-Notes for specific regions: 
+---
+
+Note: all regions are more or less complete (with the occasional small issue here and there), except for:
 - RGI04: a region wide inventory is currently being finalized by Frank Paul and colleagues, and will be submitted in January
 - RGI17: the national inventories selected by the community are not compatible at the Chile / Argentina border. As it, we can't use them for RGI7. If you have time to work on this problem, please let us know!
+
+---
 
 ![image](https://user-images.githubusercontent.com/10050469/146846864-5481d633-e7ca-4fdb-b0d5-ff5708142a8b.png)
 
@@ -32,6 +36,8 @@ Notes for specific regions:
 | 18         |        1161 |          886 |        -23.7 |     3537 |      3018 |        -14.7 |
 | 19         |      132867 |       132870 |          0   |     2752 |      2752 |          0   |
 | Global     |      746092 |       749148 |          0.4 |   216502 |    256766 |         18.6 |
+
+*Reminder: the numbers above are preliminary*
 
 ## RGI generation workflow
 
