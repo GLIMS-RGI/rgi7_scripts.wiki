@@ -33,3 +33,7 @@ The second inventory are outlines that needed correction in GLIMS (i.e. same dat
 - data: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_tar/RGI01.tar.gz
 - all GLIMS inventories: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi01_inventories.tar.gz
 - executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/RGI01.ipynb?flush_cache=true
+
+## Reviewed by
+
+- 
