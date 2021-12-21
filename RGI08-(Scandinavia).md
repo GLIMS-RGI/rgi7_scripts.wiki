@@ -29,3 +29,7 @@ Same outlines as in RGI6, except for Northern Norway where we use an updated inv
 - data: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_tar/RGI08.tar.gz
 - all GLIMS inventories: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi08_inventories.tar.gz
 - executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/RGI08.ipynb?flush_cache=true
+
+## Reviewed by
+
+- 
