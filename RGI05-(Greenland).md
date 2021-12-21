@@ -29,3 +29,7 @@ Same outlines as in RGI6 except for Northeast Greenland where we have a new subm
 - data: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_tar/RGI05.tar.gz
 - all GLIMS inventories: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi05_inventories.tar.gz
 - executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/RGI05.ipynb?flush_cache=true
+
+## Reviewed by
+
+- 
