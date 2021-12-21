@@ -37,3 +37,7 @@ For the new inventories in Argentina and Chile, **we removed the rock glaciers f
 - all GLIMS inventories: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi16_inventories.tar.gz
 - selected GLIMS inventories without rock glaciers: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l0_tmp_data/rgi16_sel_inventories.tar.gz
 - executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/RGI16.ipynb?flush_cache=true
+
+## Reviewed by
+
+- 
