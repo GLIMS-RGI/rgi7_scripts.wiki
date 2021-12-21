@@ -8,3 +8,7 @@
 - Greenland (RGI05) currently has no subregions. This should be discussed for RGI v7.1
 - Some region boundaries are running *through* glacier outlines. If at all possible, it would be preferable for region boundaries to pass through valley floors in order to avoid ambiguities. There is currently no agenda regarding this change.
 
+## Links
+
+- region files: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/00_rgi70_regions
+- executed notebook: https://nbviewer.jupyter.org/urls/cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_scripts/workflow/preprocessing/01_rgi7_reg_files.ipynb?flush_cache=true
