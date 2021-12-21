@@ -2,7 +2,7 @@
 
 You will find a detailed description of each region and links to the files / script on the table of contents on the right of this page.
 
-**Important!** These data and numbers are **preliminary**, they WILL change during the review process. 
+**Important!** These data and numbers are **preliminary**, they **WILL** change during the review process. 
 
 Notes for specific regions: 
 - RGI04: a region wide inventory is currently being finalized by Frank Paul and colleagues, and will be submitted in January
@@ -44,4 +44,4 @@ Each RGI region is created in one script (a Jupyter Notebook). All regions conta
 
 ## How to contribute
 
-See ...
+See [the review instructions](https://github.com/GLIMS-RGI/rgi7_scripts/wiki/Contribute-to-the-review-process-of-RGI7-alpha)
