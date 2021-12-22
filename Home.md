@@ -8,7 +8,7 @@ You will find a detailed description of each region and links to the files / scr
 
 Note: all regions are more or less complete (with the occasional small issue here and there), except for:
 - RGI04: a region wide inventory is currently being finalized by Frank Paul and colleagues, and will be submitted in January
-- RGI17: the national inventories selected by the community are not compatible at the Chile / Argentina border. As it, we can't use them for RGI7. If you have time to work on this problem, please let us know!
+- RGI17: the national inventories selected by the community are not compatible at the Chile / Argentina border. As is, we can't use them for RGI7. If you have time to work on this problem, please let us know!
 
 ---
 
@@ -50,4 +50,4 @@ Each RGI region is created in one script (a Jupyter Notebook). All regions conta
 
 ## How to contribute
 
-See [the review instructions](https://github.com/GLIMS-RGI/rgi7_scripts/wiki/Contribute-to-the-review-process-of-RGI7-alpha)
+See [the review instructions](https://github.com/GLIMS-RGI/rgi7_scripts/wiki/Contribute-to-the-review-process-of-RGI7-alpha).
