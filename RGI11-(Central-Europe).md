@@ -33,4 +33,5 @@ Update on both the Alps and the Pyrenees.
 
 ## Reviewed by
 
+- Antoine Rabatel (French Alps)
 - 
