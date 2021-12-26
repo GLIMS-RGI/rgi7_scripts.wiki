@@ -23,6 +23,7 @@ Update for Caucasus. Turkey and Middle-East as in RGI6.
 ## Known issues in 7a
 
 - [ ] 3 glaciers difference between version in GLIMS and final version by Levan: https://github.com/GLIMS-RGI/rgi7_scripts/issues/28
+- [ ] several mapping issues in Middle East (especially Iran). Levan is working on it: https://github.com/GLIMS-RGI/rgi7_scripts/issues/28#issuecomment-1000765222
 
 ## Links
 
