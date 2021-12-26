@@ -25,7 +25,7 @@ Several updates to RGI6.
 
 ## Known issues in 7a
 
-- none yet!
+- Some small glaciers missing (reported by Will Kochtitzky: https://github.com/GLIMS-RGI/rgi7_scripts/issues/34)
 
 ## Links
 
@@ -35,4 +35,5 @@ Several updates to RGI6.
 
 ## Reviewed by
 
+- Will Kochtitzky
 - 
