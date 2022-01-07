@@ -22,6 +22,19 @@ Before starting your review , skim through the region’s wiki page and the curr
 
 If you have some comments or questions, please fill a report on the [RGI7 issue tracker](https://github.com/GLIMS-RGI/rgi7_scripts/issues) (requires a GitHub account). If you are not familiar with GitHub, please send an email to the [RGI steering committee](https://cryosphericsciences.org/activities/working-groups/rgi-working-group/).
 
+## RGI7a online review tool
+
+[![image](https://user-images.githubusercontent.com/10050469/148533358-4d911c75-b845-4688-bb0a-54936a329bea.png)](https://jmleaglacio.users.earthengine.app/view/rgi7alphareviewerv001)
+
+[James Lea](https://www.liverpool.ac.uk/environmental-sciences/staff/james-lea/) (University of Liverpool) contributed a tool in Google Earth Engine that facilitates rapid comparison of glacier outlines to satellite image mosaics, and allows users to easily send any issues identified to the RGI working group.
+
+- **The tool can be accessed here (no registration needed)**: https://jmleaglacio.users.earthengine.app/view/rgi7alphareviewerv001
+- The code used to generate the tool can be viewed here (Google Earth Engine registration required): https://code.earthengine.google.com/f1a49839d27f67fb7dba77bf371ad8c3
+
+You can download [a PDF](https://www.dropbox.com/s/h4nc3wbl4mwywn9/RGI_toolWalkthrough.pdf?dl=1) briefly explaining how to use the tool.
+
+If you encounter any problems with the tool, please contact [James Lea](https://www.liverpool.ac.uk/environmental-sciences/staff/james-lea/).
+
 ## What will happen after the review process?
 
 All current and future issues on RGI7a will be tracked in the issue tracker. Actionable issues will be addressed before release (see [milestones](https://github.com/GLIMS-RGI/rgi7_scripts/issues?q=is%3Aopen+is%3Aissue+milestone%3A7.0a). More time consuming issues will be addressed at a later stage. Even if we can’t act on it immediately, please report any issue you’ll discover. We expect new versions of the RGI (e.g. RGI v7.1) to be released much more easily in the future! 
