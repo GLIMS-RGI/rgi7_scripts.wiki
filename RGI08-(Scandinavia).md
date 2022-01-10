@@ -23,6 +23,7 @@ Same outlines as in RGI6, except for Northern Norway where we use an updated inv
 ## Known issues in 7a
 
 - [ ] Outlines at the Norway / Sweden border follow country boundaries: https://github.com/GLIMS-RGI/rgi7_scripts/issues/26 ,  https://trello.com/c/gprXN5RU
+- [ ] Outlines in Sweden have a projection shift of 100-200 m: https://github.com/GLIMS-RGI/rgi7_scripts/issues/36 
 
 ## Links
 
@@ -32,4 +33,5 @@ Same outlines as in RGI6, except for Northern Norway where we use an updated inv
 
 ## Reviewed by
 
+- Erik Mannerfelt @erikmannerfelt 
 - 
