@@ -1,6 +1,10 @@
 ## Outlines
 
-Same as RGI6 for now. 
+*Currently: same as RGI6.*
+
+**But we expect a full replace by Philipp and Frank. Until they submit, RGI6 is reproduced.**
+
+**No need for review yet!**
 
 Note that the Argentina and Chile inventories are OK for this region (and we planned to use them), but there are two issues:
 - the Chile inventory has some issues (https://github.com/GLIMS-RGI/rgi7_scripts/issues/32) and would need some quality check / geometry cleaning.
