@@ -1,8 +1,10 @@
 ## Outlines
 
-Currently: same as RGI6.
+*Currently: same as RGI6.*
 
-But we expect a full replace by Philipp and Frank. Until they submit, RGI6 is reproduced.
+**But we expect a full replace by Philipp and Frank. Until they submit, RGI6 is reproduced.**
+
+**No need for review yet!**
 
 ![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI04/isrgi6_map.png)
 
