@@ -6,9 +6,9 @@ You will find a detailed description of each region and links to the files / scr
 
 ---
 
-Note: all regions are more or less complete (with the occasional small issue here and there), except for:
-- RGI04: a region wide inventory is currently being finalized by Frank Paul and colleagues, and will be submitted in January
-- RGI17: the national inventories selected by the community are not compatible at the Chile / Argentina border. As is, we can't use them for RGI7. If you have time to work on this problem, please let us know!
+Note: all regions are nearly complete (with the occasional small issue here and there), **except for**:
+- **RGI04**: a region wide inventory is currently being finalized by Frank Paul, Philipp Rastner and colleagues, and will be submitted in January
+- **RGI17**: the national inventories selected by the community are not compatible at the Chile / Argentina border. Frank Paul and Philipp Rastner are working on this issue.
 
 ---
 
