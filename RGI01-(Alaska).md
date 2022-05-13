@@ -2,7 +2,7 @@
 
 Same outlines as in RGI6.
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/isrgi6_map.png?maxAge=2592000)
 
 | subm_id       | 624                                                                                       | 756                                                                                       |
 |:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|
@@ -19,9 +19,9 @@ Same outlines as in RGI6.
 
 The second inventory are outlines that needed correction in GLIMS (i.e. same data).
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/inventory_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/inventory_map.png?maxAge=2592000)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/date_hist.png?maxAge=2592000)
 
 ## Known issues in 7a
 
