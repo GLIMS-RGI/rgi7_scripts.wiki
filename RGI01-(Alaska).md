@@ -4,10 +4,10 @@ Same outlines as in RGI6.
 
 ![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/isrgi6_map.png)
 
-| subm_id       | 624                                                                                       | 747                                                                                       |
+| subm_id       | 624                                                                                       | 756                                                                                       |
 |:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|
-| N             | 27104                                                                                     | 2                                                                                         |
-| A             | 86717.5                                                                                   | 5.9                                                                                       |
+| N             | 27104                                                                                     | 3                                                                                         |
+| A             | 86717.5                                                                                   | 7.1                                                                                       |
 | analysts      | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley |
 | submitters    | Cogley                                                                                    | Bolch                                                                                     |
 | release_date  | 2015                                                                                      | 2021                                                                                      |
@@ -26,7 +26,7 @@ The second inventory are outlines that needed correction in GLIMS (i.e. same dat
 ## Known issues in 7a
 
 - [x] two outlines (multipolygon) are [wrongly merged](https://github.com/GLIMS-RGI/glims_issue_tracker/issues/5) in GLIMS 
-- [ ] In the correction process another outline disappeared. Trello card: https://trello.com/c/9yUMSONP/186-new-missing-geometry-in-alaska
+- [x] In the correction process another outline disappeared. Trello card: https://trello.com/c/9yUMSONP/186-new-missing-geometry-in-alaska
 
 ## Links
 
