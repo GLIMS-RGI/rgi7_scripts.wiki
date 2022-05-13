@@ -16,13 +16,13 @@ Same outlines as in RGI6.
 | src_date_min  | 1968                                                                   | 2004                | 2006                | 2006                | 1943             | 2001              |
 | src_date_max  | 1999                                                                   | 2006                | 2006                | 2006                | 1987             | 2001              |
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI02/inventory_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI02/inventory_map.png?maxAge=2592000)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI02/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI02/date_hist.png?maxAge=2592000)
 
 The old outlines are all from the Fountain inventories which are based on topo maps:
 
-![image](https://user-images.githubusercontent.com/10050469/145688029-bf952392-af83-4933-869a-005a3e2eb3bb.png)
+![image](https://user-images.githubusercontent.com/10050469/145688029-bf952392-af83-4933-869a-005a3e2eb3bb.png?maxAge=2592000)
 
 ## Known issues in 7a
 
