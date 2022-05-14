@@ -1,6 +1,6 @@
 ## Outlines
 
-Same outlines as in RGI6, except for Northern Norway where we use an updated inventory.
+Same outlines as in RGI6 (in Northern Norway new outlines were available, but we decided to not update the old ones for consistency).
 
 ![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI08/isrgi6_map.png?maxAge=2592000)
 
