@@ -1,13 +1,13 @@
 ## Outlines
 
-Same outlines as in RGI6 except for Northeast Greenland where we have a new submission.
+Same outlines as in RGI6 except for Northeast Greenland where we have a new submission. **Connectivity levels 2 are filtered out.**
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI05/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI05/isrgi6_map.png?maxAge=2592000)
 
-| subm_id       | 580                                                                    | 729           |
+| subm_id       | 751                                                                    | 729           |
 |:--------------|:-----------------------------------------------------------------------|:--------------|
-| N             | 20128                                                                  | 715           |
-| A             | 128053.5                                                               | 3233.0        |
+| N             | 19173                                                                  | 715           |
+| A             | 87137.8                                                                | 3233.0        |
 | analysts      | Bolch, Howat, LeBris, Moelg, Negrete, Paul, Rastner                    | Paul, Rastner |
 | submitters    | Cogley                                                                 | Paul          |
 | release_date  | 2014                                                                   | 2021          |
@@ -16,13 +16,13 @@ Same outlines as in RGI6 except for Northeast Greenland where we have a new subm
 | src_date_min  | 1994                                                                   | 1978          |
 | src_date_max  | 2010                                                                   | 1978          |
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI05/inventory_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI05/inventory_map.png?maxAge=2592000)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI05/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI05/date_hist.png?maxAge=2592000)
 
 ## Known issues in 7a
 
-- [ ] Large issue with rock outcrops in GLIMS: https://github.com/GLIMS-RGI/rgi7_scripts/issues/11 . This leads to an overestimated area of about 561 km²
+- [x] Large issue with rock outcrops in GLIMS: https://github.com/GLIMS-RGI/rgi7_scripts/issues/11 . This leads to an overestimated area of about 561 km²
 
 ## Links
 
