@@ -2,7 +2,7 @@
 
 Same outlines as in RGI6, except for Jan Mayen.
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI07/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI07/isrgi6_map.png?maxAge=2592000)
 
 | subm_id       | 563                             | 720                   |
 |:--------------|:--------------------------------|:----------------------|
@@ -16,9 +16,9 @@ Same outlines as in RGI6, except for Jan Mayen.
 | src_date_min  | 2000                            | 2002                  |
 | src_date_max  | 2010                            | 2002                  |
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI07/inventory_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI07/inventory_map.png?maxAge=2592000)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI07/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI07/date_hist.png?maxAge=2592000)
 
 ## Known issues in 7a
 
