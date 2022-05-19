@@ -2,12 +2,12 @@
 
 We use GAMDAM v2 everywhere.
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/isrgi6_map.png?maxAge=2592000)
 
-| subm_id       | 698     |
+| subm_id       | 752     |
 |:--------------|:--------|
-| N             | 18542   |
-| A             | 16044.5 |
+| N             | 18588   |
+| A             | 16044.9 |
 | analysts      | Sakai   |
 | submitters    | Sakai   |
 | release_date  | 2018    |
@@ -16,13 +16,14 @@ We use GAMDAM v2 everywhere.
 | src_date_min  | 1989    |
 | src_date_max  | 2013    |
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/inventory_map.png)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/inventory_map.png?maxAge=2592000)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI15/date_hist.png?maxAge=2592000)
 
 ## Known issues in 7a
 
-- [ ] Several entities wrongly merged. GLIMS will re-ingest entire GAMDAM: https://github.com/GLIMS-RGI/rgi7_scripts/issues/3
+- [x] Several entities wrongly merged. GLIMS will re-ingest entire GAMDAM: https://github.com/GLIMS-RGI/rgi7_scripts/issues/3
 
 ## Links
 
