@@ -1,28 +1,29 @@
 ## Outlines
 
-Same outlines as in RGI6.
+Same outlines as in RGI6 except for a revision of three outlines [by Will](https://github.com/GLIMS-RGI/rgi7_scripts/issues/4).
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/isrgi6_map.png?maxAge=2592000)
 
-| subm_id       | 567                             |
-|:--------------|:--------------------------------|
-| N             | 1069                            |
-| A             | 51591.5                         |
-| analysts      | Moholdt                         |
-| submitters    | Koenig                          |
-| release_date  | 2013                            |
-| geog_area     | Svalbard, Jan Mayen, and Bouvet |
-| src_date_mode | 2002                            |
-| src_date_min  | 2000                            |
-| src_date_max  | 2010                            |
+| subm_id       | 567                             | 759                             |
+|:--------------|:--------------------------------|:--------------------------------|
+| N             | 1066                            | 3                               |
+| A             | 50753.2                         | 841.8                           |
+| analysts      | Moholdt                         | Kochtitzky                      |
+| submitters    | Koenig                          | Kochtitzky                      |
+| release_date  | 2013                            | 2021                            |
+| geog_area     | Svalbard, Jan Mayen, and Bouvet | Svalbard, Jan Mayen, and Bouvet |
+| src_date_mode | 2002                            | 2000                            |
+| src_date_min  | 2000                            | 2000                            |
+| src_date_max  | 2010                            | 2000                            |
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/inventory_map.png)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/inventory_map.png?maxAge=2592000)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI09/date_hist.png?maxAge=2592000)
 
 ## Known issues in 7a
 
-- [ ] One glacier has a wrong ice divide. A potential correction is in the pipeline: https://github.com/GLIMS-RGI/rgi7_scripts/issues/4
+- [x] One glacier has a wrong ice divide. A potential correction is in the pipeline: https://github.com/GLIMS-RGI/rgi7_scripts/issues/4
 
 ## Links
 
