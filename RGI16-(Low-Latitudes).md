@@ -5,31 +5,33 @@
 
 For the new inventories in Argentina and Chile, **we removed the rock glaciers from the sample** (several hundreds). Note that while the Argentina and Chile inventories are OK for this region, they cannot be used for RGI17 just below (see the RGI17 page for context).
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/isrgi6_map.png?maxAge=2592000)
 
 | subm_id       | 591                                                                    | 748                     | 730                                                                 | 700                                                                                   |
 |:--------------|:-----------------------------------------------------------------------|:------------------------|:--------------------------------------------------------------------|:--------------------------------------------------------------------------------------|
-| N             | 188                                                                    | 3549                    | 71                                                                  | 21                                                                                    |
-| A             | 199.1                                                                  | 1737.2                  | 13.2                                                                | 1.5                                                                                   |
+| N             | 111                                                                    | 3497                    | 20                                                                  | 18                                                                                    |
+| A             | 161.2                                                                  | 1734.8                  | 9.4                                                                 | 1.5                                                                                   |
 | analysts      | Kienholz, Miles, Sharp, Wyatt                                          | Goerlich, Paul, Rastner | Albornoz, Arias, Barcaza, Garcia, Nussbaumer, Tapia, Valdes, Videla | Castro, Gargantini, Gimenez, Hidalgo, Masiokas, Pecker Marcosig, Pitte, Ruiz, Zalazar |
 | submitters    | Cogley                                                                 | Paul                    | Barcaza                                                             | Hidalgo                                                                               |
 | release_date  | 2015                                                                   | 2021                    | 2018                                                                | 2018                                                                                  |
 | geog_area     | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS | Various (GlobGlacier)   | Chilean glaciers, between -18 and -56 degrees latitude              | Argentina                                                                             |
 | src_date_mode | 2000                                                                   | 1998                    | 2002                                                                | 2009                                                                                  |
-| src_date_min  | 1990                                                                   | 1998                    | 2002                                                                | 2008                                                                                  |
-| src_date_max  | 2002                                                                   | 1998                    | 2002                                                                | 2010                                                                                  |
+| src_date_min  | 2000                                                                   | 1998                    | 2002                                                                | 2008                                                                                  |
+| src_date_max  | 2000                                                                   | 1998                    | 2002                                                                | 2010                                                                                  |
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/inventory_map.png)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/inventory_map.png?maxAge=2592000)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/date_hist.png?maxAge=2592000)
 
 ## Known issues in 7a
 
-- [ ] Mount Kibo outline in GLIMS has artifacts: https://github.com/GLIMS-RGI/rgi7_scripts/issues/31 
-- [ ] Cotopaxi outline in GLIMS is outdated: https://github.com/GLIMS-RGI/rgi7_scripts/issues/30
+- [x] Mount Kibo outline in GLIMS has artifacts: https://github.com/GLIMS-RGI/rgi7_scripts/issues/31 
+- [x] Cotopaxi outline in GLIMS is outdated: https://github.com/GLIMS-RGI/rgi7_scripts/issues/30
 - [ ] We may have missed a few Columbian glaciers are the Chile / Columbia border. I preferred to stick to the Chilean inventory to avoid weird inconsistencies.
 - [ ] The Chilean inventory is missing the glacier classification attribute in GLIMS: https://github.com/GLIMS-RGI/rgi7_scripts/issues/32
-- [ ] In general this region is quite challenging. It needs a thorough review.
+
+In general this region is quite challenging. It needs a thorough review.
 
 ## Links
 
@@ -40,4 +42,4 @@ For the new inventories in Argentina and Chile, **we removed the rock glaciers f
 
 ## Reviewed by
 
-- 
+- Antoine Rabatel
