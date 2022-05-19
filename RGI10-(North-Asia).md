@@ -2,37 +2,36 @@
 
 Several updates to RGI6. 
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/isrgi6_map.png?maxAge=2592000)
 
-| subm_id       | 636                                                                    | 698    | 726        | 743                           |
-|:--------------|:-----------------------------------------------------------------------|:-------|:-----------|:------------------------------|
-| N             | 1646                                                                   | 2984   | 12         | 2471                          |
-| A             | 394.0                                                                  | 1245.2 | 73.0       | 926.7                         |
-| analysts      | Cogley, Earl, Gardner, Raup                                            | Sakai  | Kochtitzky | Barr, Khromova, Paul, Rastner |
-| submitters    | Cogley                                                                 | Sakai  | Kochtitzky | Paul                          |
-| release_date  | 2015                                                                   | 2018   | 2021       | 2021                          |
-| geog_area     | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS | Asia   | Canada     | Various (GlobGlacier)         |
-| src_date_mode | 2013                                                                   | 2002   | 1999       | 2000                          |
-| src_date_min  | 1999                                                                   | 1996   | 1999       | 2000                          |
-| src_date_max  | 2013                                                                   | 2008   | 2000       | 2016                          |
-
+| subm_id       | 636                                                                    | 743                           | 752    | 726        |
+|:--------------|:-----------------------------------------------------------------------|:------------------------------|:-------|:-----------|
+| N             | 1646                                                                   | 2471                          | 3001   | 12         |
+| A             | 394.0                                                                  | 926.7                         | 1245.2 | 73.0       |
+| analysts      | Cogley, Earl, Gardner, Raup                                            | Barr, Khromova, Paul, Rastner | Sakai  | Kochtitzky |
+| submitters    | Cogley                                                                 | Paul                          | Sakai  | Kochtitzky |
+| release_date  | 2015                                                                   | 2021                          | 2018   | 2021       |
+| geog_area     | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS | Various (GlobGlacier)         | Asia   | Canada     |
+| src_date_mode | 2013                                                                   | 2000                          | 2002   | 1999       |
+| src_date_min  | 1999                                                                   | 2000                          | 1996   | 1999       |
+| src_date_max  | 2013                                                                   | 2016                          | 2008   | 2000       |
 
 - 636 is RGI6
-- 698 is GAMDAMv2 - we use it
+- 752 is GAMDAMv2 - we use it
 - 726 is a mapping of a few remaining nominal glaciers on three De Long Islands
 - 743 is an update of the Barr inventory for Kamchatka
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/inventory_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/inventory_map.png?maxAge=2592000)
 
 We also removed nominal glaciers on Wrangel Island - there does not seem to be glaciers there.
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/date_hist.png?maxAge=2592000)
 
 ## Known issues in 7a
 
 - possibly some small glaciers in the Sayan Mountains may not have been mapped in GAMDAM v2, but its hard to tell. 
-- similarly, southern Kamchatka has a few outlines which are not in 743
-- [ ] GAMDAM v2 needs to be ingest in GLIMS again: https://github.com/GLIMS-RGI/rgi7_scripts/issues/3
+- [ ] southern Kamchatka has a few outlines which are not in 743 . is being ingested: https://trello.com/c/t9y3jbGv
+- [x] GAMDAM v2 needs to be ingest in GLIMS again: https://github.com/GLIMS-RGI/rgi7_scripts/issues/3
 
 ## Links
 
