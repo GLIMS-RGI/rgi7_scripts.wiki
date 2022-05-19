@@ -2,11 +2,11 @@
 
 We use GAMDAM v2 everywhere.
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI14/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI14/isrgi6_map.png?maxAge=2592000)
 
-| subm_id       | 698     |
+| subm_id       | 752     |
 |:--------------|:--------|
-| N             | 37426   |
+| N             | 37566   |
 | A             | 33075.3 |
 | analysts      | Sakai   |
 | submitters    | Sakai   |
@@ -17,13 +17,15 @@ We use GAMDAM v2 everywhere.
 | src_date_max  | 2009    |
 
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI14/inventory_map.png)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI14/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI14/inventory_map.png?maxAge=2592000)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI14/date_hist.png?maxAge=2592000)
 
 ## Known issues in 7a
 
-- [ ] Several entities wrongly merged. GLIMS will re-ingest entire GAMDAM: https://github.com/GLIMS-RGI/rgi7_scripts/issues/3
+- [x] Several entities wrongly merged. GLIMS will re-ingest entire GAMDAM: https://github.com/GLIMS-RGI/rgi7_scripts/issues/3
+- [ ] A few duplicates from the original dataset made it into glims: https://github.com/GLIMS-RGI/glims_issue_tracker/issues/10
 
 ## Links
 
@@ -33,5 +35,4 @@ We use GAMDAM v2 everywhere.
 
 ## Reviewed by
 
-- Will Kochtitzky
 - 
