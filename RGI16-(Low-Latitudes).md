@@ -5,7 +5,7 @@
 
 For the new inventories in Argentina and Chile, **we removed the rock glaciers from the sample** (several hundreds). Note that while the Argentina and Chile inventories are OK for this region, they cannot be used for RGI17 just below (see the RGI17 page for context).
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/isrgi6_map.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/isrgi6_map.png?maxAge=2592001)
 
 | subm_id       | 591                                                                    | 754                                                                    | 753                                                                    | 748                     | 730                                                                 | 700                                                                                   |
 |:--------------|:-----------------------------------------------------------------------|:-----------------------------------------------------------------------|:-----------------------------------------------------------------------|:------------------------|:--------------------------------------------------------------------|:--------------------------------------------------------------------------------------|
@@ -20,9 +20,9 @@ For the new inventories in Argentina and Chile, **we removed the rock glaciers f
 | src_date_max  | 2002                                                                   | 2000                                                                   | 1997                                                                   | 1998                    | 2002                                                                | 2010                                                                                  |
 
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/inventory_map.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/inventory_map.png?maxAge=2592001)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/date_hist.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI16/date_hist.png?maxAge=2592001)
 
 ## Known issues in 7a
 
