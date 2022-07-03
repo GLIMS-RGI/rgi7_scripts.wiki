@@ -2,7 +2,7 @@
 
 Several updates to RGI6. 
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/isrgi6_map.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/isrgi6_map.png?maxAge=2592001)
 
 | subm_id       | 636                                                                    | 761                                     | 752    | 726        |
 |:--------------|:-----------------------------------------------------------------------|:----------------------------------------|:-------|:-----------|
@@ -22,11 +22,11 @@ Several updates to RGI6.
 - 726 is a mapping of a few remaining nominal glaciers on three De Long Islands
 - 761 is an update of the Barr inventory for Kamchatka
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/inventory_map.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/inventory_map.png?maxAge=2592001)
 
 We also removed nominal glaciers on Wrangel Island - there does not seem to be glaciers there.
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/date_hist.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI10/date_hist.png?maxAge=2592001)
 
 ## Known issues in 7a
 
