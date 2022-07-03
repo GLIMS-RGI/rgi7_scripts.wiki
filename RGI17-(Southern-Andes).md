@@ -1,36 +1,29 @@
 ## Outlines
 
-*Currently: same as RGI6.*
+Entirely new inventory based on the Argentina and Chile inventory, merged at the border and slightly corrected by Philipp and Frank.
 
-**But we expect a full replace by Philipp and Frank. Until they submit, RGI6 is reproduced.**
 
-**No need for review yet!**
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI17/isrgi6_map.png?)
 
-Note that the Argentina and Chile inventories are OK for this region (and we planned to use them), but there are two issues:
-- the Chile inventory has some issues (https://github.com/GLIMS-RGI/rgi7_scripts/issues/32) and would need some quality check / geometry cleaning.
-- the Argentina inventory is dated 10 year later than Chile, and there are large inconsistencies at the border. As is we can't use them, or we would have to make a complex mix of RGI6 / Chile / Argentina inventories.
+| subm_id       | 764                   |
+|:--------------|:----------------------|
+| N             | 30701                 |
+| A             | 27675.1               |
+| analysts      | Paul, Rastner         |
+| submitters    | Paul                  |
+| release_date  | 2022                  |
+| geog_area     | Various (GlobGlacier) |
+| src_date_mode | 2001                  |
+| src_date_min  | 2000                  |
+| src_date_max  | 2013                  |
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI17/isrgi6_map.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI17/inventory_map.png?)
 
-| subm_id       | 592                                                                    | 97                                                     | 98                                                     | 99                                                     | 100                                                    | 101                                                    |
-|:--------------|:-----------------------------------------------------------------------|:-------------------------------------------------------|:-------------------------------------------------------|:-------------------------------------------------------|:-------------------------------------------------------|:-------------------------------------------------------|
-| N             | 15800                                                                  | 15                                                     | 39                                                     | 19                                                     | 23                                                     | 13                                                     |
-| A             | 25470.8                                                                | 182.7                                                  | 739.6                                                  | 1015.9                                                 | 862.0                                                  | 1165.2                                                 |
-| analysts      | De Angelis, Miles, Moelg, Paul, Sharp, Wyatt                           | Rivera                                                 | Rivera                                                 | Rivera                                                 | Rivera                                                 | Rivera                                                 |
-| submitters    | Cogley                                                                 | Bown                                                   | Bown                                                   | Bown                                                   | Bown                                                   | Bown                                                   |
-| release_date  | 2015                                                                   | 2005                                                   | 2005                                                   | 2005                                                   | 2005                                                   | 2005                                                   |
-| geog_area     | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS | Chilean glaciers, between -18 and -56 degrees latitude | Chilean glaciers, between -18 and -56 degrees latitude | Chilean glaciers, between -18 and -56 degrees latitude | Chilean glaciers, between -18 and -56 degrees latitude | Chilean glaciers, between -18 and -56 degrees latitude |
-| src_date_mode | 2000                                                                   | 2001                                                   | 2001                                                   | 2001                                                   | 2001                                                   | 2001                                                   |
-| src_date_min  | 2000                                                                   | 2001                                                   | 2001                                                   | 2001                                                   | 2001                                                   | 2001                                                   |
-| src_date_max  | 2000                                                                   | 2001                                                   | 2001                                                   | 2001                                                   | 2001                                                   | 2001                                                   |
-
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI17/inventory_map.png)
-
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI17/date_hist.png)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI17/date_hist.png?)
 
 ## Known issues in 7a
 
-- [ ] about 7 km2 difference with RGI6, which is due to small inconsistencies here and there.
+- [ ] A few duplicates (corrected in script) and glacier primeclass attrs missing: https://trello.com/c/RXROzM6j
 
 ## Links
 
