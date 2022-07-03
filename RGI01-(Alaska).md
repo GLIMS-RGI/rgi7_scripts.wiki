@@ -27,6 +27,7 @@ The second inventory are outlines that needed correction in GLIMS (i.e. same dat
 
 - [x] two outlines (multipolygon) are [wrongly merged](https://github.com/GLIMS-RGI/glims_issue_tracker/issues/5) in GLIMS 
 - [x] In the correction process another outline disappeared. Trello card: https://trello.com/c/9yUMSONP/186-new-missing-geometry-in-alaska
+- [ ] A few outlines are missing: https://github.com/GLIMS-RGI/rgi7_scripts/issues/41 
 
 ## Links
 
