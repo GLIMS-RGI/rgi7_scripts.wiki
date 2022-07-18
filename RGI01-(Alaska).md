@@ -2,32 +2,32 @@
 
 Same outlines as in RGI6.
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/isrgi6_map.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/isrgi6_map.png?maxAge=2592001)
 
-| subm_id       | 624                                                                                       | 756                                                                                       |
-|:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|
-| N             | 27104                                                                                     | 3                                                                                         |
-| A             | 86717.5                                                                                   | 7.1                                                                                       |
-| analysts      | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley |
-| submitters    | Cogley                                                                                    | Bolch                                                                                     |
-| release_date  | 2015                                                                                      | 2021                                                                                      |
-| geog_area     | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                    | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                    |
-| src_date_mode | 2010                                                                                      | 2010                                                                                      |
-| src_date_min  | 2000                                                                                      | 2010                                                                                      |
-| src_date_max  | 2011                                                                                      | 2010                                                                                      |
+| subm_id       | 624                                                                                       | 756                                                                                       | 766    |
+|:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|:-------|
+| N             | 27104                                                                                     | 3                                                                                         | 42     |
+| A             | 86717.5                                                                                   | 7.1                                                                                       | 10.7   |
+| analysts      | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | McNabb |
+| submitters    | Cogley                                                                                    | Bolch                                                                                     | McNabb |
+| release_date  | 2015                                                                                      | 2021                                                                                      | 2020   |
+| geog_area     | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                    | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                    | Alaska |
+| src_date_mode | 2010                                                                                      | 2010                                                                                      | 1999   |
+| src_date_min  | 2000                                                                                      | 2010                                                                                      | 1999   |
+| src_date_max  | 2011                                                                                      | 2010                                                                                      | 1999   |
 
 
-The second inventory are outlines that needed correction in GLIMS (i.e. same data).
+The 756 inventory are outlines that needed correction in GLIMS (i.e. same data). The 766 inventory are new outlines for [previously uncharted glaciers](https://github.com/GLIMS-RGI/rgi7_scripts/issues/41).
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/inventory_map.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/inventory_map.png?maxAge=2592001)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/date_hist.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/date_hist.png?maxAge=2592001)
 
 ## Known issues in 7a
 
 - [x] two outlines (multipolygon) are [wrongly merged](https://github.com/GLIMS-RGI/glims_issue_tracker/issues/5) in GLIMS 
 - [x] In the correction process another outline disappeared. Trello card: https://trello.com/c/9yUMSONP/186-new-missing-geometry-in-alaska
-- [ ] A few outlines are missing: https://github.com/GLIMS-RGI/rgi7_scripts/issues/41 
+- [x] A few outlines are missing: https://github.com/GLIMS-RGI/rgi7_scripts/issues/41 
 
 ## Links
 
@@ -37,4 +37,4 @@ The second inventory are outlines that needed correction in GLIMS (i.e. same dat
 
 ## Reviewed by
 
-- 
+- Bob McNabb  
