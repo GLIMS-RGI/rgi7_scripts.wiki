@@ -17,6 +17,32 @@
 - Greenland (RGI05) currently has no subregions. This should be discussed for RGI v7.1
 - Some region boundaries are running *through* glacier outlines. If at all possible, it would be preferable for region boundaries to pass through valley floors in order to avoid ambiguities. There is currently no agenda regarding this change.
 
+## Summary of first-order regions
+
+|   o1region | full_name                  | long_code                         |
+|-----------:|:---------------------------|:----------------------------------|
+|         01 | Alaska                     | 01_alaska                         |
+|         02 | Western Canada and USA     | 02_western_canada_usa             |
+|         03 | Arctic Canada, North       | 03_arctic_canada_north            |
+|         04 | Arctic Canada, South       | 04_arctic_canada_south            |
+|         05 | Greenland Periphery        | 05_greenland_periphery            |
+|         06 | Iceland                    | 06_iceland                        |
+|         07 | Svalbard and Jan Mayen     | 07_svalbard_jan_mayen             |
+|         08 | Scandinavia                | 08_scandinavia                    |
+|         09 | Russian Arctic             | 09_russian_arctic                 |
+|         10 | Asia, North                | 10_asia_north                     |
+|         10 | Asia, North                | 10_asia_north                     |
+|         11 | Central Europe             | 11_central_europe                 |
+|         12 | Caucasus and Middle East   | 12_caucasus_middle_east           |
+|         13 | Asia, Central              | 13_asia_central                   |
+|         14 | Asia, South West           | 14_asia_south_west                |
+|         15 | Asia, South East           | 15_asia_south_east                |
+|         16 | Low Latitudes              | 16_low_latitudes                  |
+|         17 | Southern Andes             | 17_southern_andes                 |
+|         18 | New Zealand                | 18_new_zealand                    |
+|         19 | Antarctic and Subantarctic | 19_subantarctic_antarctic_islands |
+
+
 ## Links
 
 - region files: https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/00_rgi70_regions
