@@ -41,8 +41,8 @@ RGI7 is a considerable improvement in many regions of the world, most of them ha
 |                   |   RGI6 (%) |   RGI7 (%) |
 |:------------------|-----------:|-----------:|
 | 2000 ± 2 years    |       48.9 |       57.8 |
-| 2000 ± 5 years    |       15.9 |       18.4 |
-| 2000 ± 10 years   |       27   |       19.7 |
+| 2000 ± 2-5 years  |       15.9 |       18.4 |
+| 2000 ± 5-10 years |       27   |       19.7 |
 | > 2000 ± 10 years |        8.2 |        4.1 |
 
 A striking figure of the new RGI7 is the 30% increase in the number of glaciers, in some regions even a doubling (RGI17). This is perhaps one of the best proof of improvement in the inventory, with the newly mapped small ice bodies partially closing the "gap" of the [uncharted small glaciers](https://www.nature.com/articles/s41586-018-0687-9).
@@ -67,9 +67,9 @@ A striking figure of the new RGI7 is the 30% increase in the number of glaciers,
 Each RGI region is created in one script (a Jupyter Notebook). All regions contain more or less the same steps, which can be briefly described as such:
 1. **Read ALL outlines** out of GLIMS (see [preprocessing](https://github.com/GLIMS-RGI/rgi7_scripts#01-pre-processing-workflow) for more details about how we fetch GLIMS data). These outlines are already cropped to the region of interest.
 2. We provide an **overview of the content**: this is a list of the different inventories  and submissions to GLIMS, with information about total area covered and who submitted and generated the outlines. Since this information is often not enough, what we do next is to store each inventory in a separate file for manual checks in qGIS.
-3. **Outline selection.** Here we based our decisions based on recommendations from the community (for example, the consensus is that GAMDAM v2 is the best inventory for HMA) or, when these recommendations were not applicable (e.g. for RGI17), we fall back to reproducing RGI6. The outline selection in practice can be either trivial (one inventory per region or subregion, no overlap) or more complex (inventories overlap). In the latter case, we use additional region polygons (drawn in qGIS and stored as a shapefile) to help the process of a specific inventory for a subregion and then discard the others.
+3. **Outline selection.** Here we based our decisions based on recommendations from the community (for example, the consensus is that GAMDAM v2 is the best inventory for HMA) or, when these recommendations were not applicable we fall back to reproducing RGI6. The outline selection in practice can be either trivial (one inventory per region or subregion, no overlap) or more complex (inventories overlap). In the latter case, we use additional region polygons (drawn in qGIS and stored as a shapefile) to help the process of a specific inventory for a subregion and then discard the others.
 4. **Sanity checks and plots**: this is mostly to write the documentation in this wiki - the plots and tables are then copied in here.
-5. **Quantitative quality checks**: we comparing the generated data to the reference inventores: e.g. RGI6 where the outlines did not change and, when possible, the original inventory that was submitted to GLIMS. This step is necessary because several things can go wrong either in the GLIMS ingest procedure, our in our preprocessing workflow. We can almost never guarantee a 1 to 1 equivalence to the original inventory, but we try. When we do not succeed, we [open an issue](https://github.com/GLIMS-RGI/rgi7_scripts/issues) about the problem.
+5. **Quantitative quality checks**: we compare the generated data to the reference inventories: e.g. RGI6 where the outlines did not change and, when possible, the original inventory that was submitted to GLIMS. This step is necessary because several things can go wrong either in the GLIMS ingest procedure, our in our preprocessing workflow. We can almost never guarantee a 1 to 1 equivalence to the original inventory, but we try. When we do not succeed, we [open an issue](https://github.com/GLIMS-RGI/rgi7_scripts/issues) about the problem.
 
 ## How to contribute
 
