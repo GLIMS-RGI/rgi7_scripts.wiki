@@ -6,7 +6,7 @@ Download the current RGI7 (beta v0, with unpopulated "RGI-like" attributes): htt
 
 ## RGI7 beta v0 status (prefinal)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/global_map.png?maxAge=2592001)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/global_map.png?maxAge=2592002)
 *Figure 1: map of glacier locations, with newly inventoried glaciers marked in red.* 
 
 *Table 1: number of glaciers and glacier area per RGI region:*
@@ -17,7 +17,7 @@ Download the current RGI7 (beta v0, with unpopulated "RGI-like" attributes): htt
 | 02         |       14524 |       14530 |          0   |    18855 |    18859 |          0   |
 | 03         |      105110 |      105371 |          0.2 |     4556 |     5227 |         14.7 |
 | 04         |       40888 |       40530 |         -0.9 |     7415 |    10934 |         47.5 |
-| 05         |      130071 |       90370 |        -30.5 |    20261 |    19888 |         -1.8 |
+| 05         |       89717 |       90370 |          0.7 |    19306 |    19888 |          3   |
 | 06         |       11059 |       11059 |          0   |      568 |      568 |          0   |
 | 07         |       33958 |       33958 |          0   |     1615 |     1667 |          3.2 |
 | 08         |        2949 |        2949 |          0   |     3417 |     3413 |         -0.1 |
@@ -32,7 +32,7 @@ Download the current RGI7 (beta v0, with unpopulated "RGI-like" attributes): htt
 | 17         |       29429 |       27675 |         -6   |    15908 |    30700 |         93   |
 | 18         |        1161 |         886 |        -23.7 |     3537 |     3018 |        -14.7 |
 | 19         |      132867 |      132708 |         -0.1 |     2752 |     2946 |          7   |
-| Global     |      746092 |      705941 |         -5.4 |   216502 |   274418 |         26.8 |
+| Global     |      705738 |      705941 |          0   |   215547 |   274418 |         27.3 |
 
 RGI7 is a considerable improvement in many regions of the world, most of them having been entirely remapped. There are no "nominal glaciers" left (glaciers without outlines), and crude errors in several regions (e.g. RGI12) have been addressed. For a description of the changes, visit each region's respective wiki page. In addition to quality, the proximity of the RGI date to the target year 2000 has been improved.
 
@@ -40,25 +40,26 @@ RGI7 is a considerable improvement in many regions of the world, most of them ha
 
 |                   |   RGI6 (%) |   RGI7 (%) |
 |:------------------|-----------:|-----------:|
-| 2000 ± 2 years    |       49.1 |       57.8 |
+| 2000 ± 2 years    |       48.9 |       57.8 |
 | 2000 ± 5 years    |       15.9 |       18.4 |
-| 2000 ± 10 years   |       26.9 |       19.7 |
-| > 2000 ± 10 years |        8.1 |        4.1 |
+| 2000 ± 10 years   |       27   |       19.7 |
+| > 2000 ± 10 years |        8.2 |        4.1 |
 
 A striking figure of the new RGI7 is the 30% increase in the number of glaciers, in some regions even a doubling (RGI17). This is perhaps one of the best proof of improvement in the inventory, with the newly mapped small ice bodies partially closing the "gap" of the [uncharted small glaciers](https://www.nature.com/articles/s41586-018-0687-9).
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/global_histogram.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/global_histogram.png?maxAge=2592001)
 *Figure 2: histogram of glacier size categories.* 
 
 *Table 3: glacier numbers per size category:*
 
 |            |   RGI6 (N) |   RGI6 (%) |   RGI7 (N) |   RGI7 (%) |
 |:-----------|-----------:|-----------:|-----------:|-----------:|
-| < 1 km²    |     170902 |      78.94 |     229693 |      83.7  |
-| 1-10 km²   |      38434 |      17.75 |      38001 |      13.85 |
-| 10-100 km² |       6152 |       2.84 |       5763 |       2.1  |
-| > 100 km²  |       1014 |       0.47 |        961 |       0.35 |
-| Total      |     216502 |     100    |     274418 |     100    | 
+| < 1 km²    |     170591 |      79.14 |     229693 |      83.7  |
+| 1-10 km²   |      38040 |      17.65 |      38001 |      13.85 |
+| 10-100 km² |       5954 |       2.76 |       5763 |       2.1  |
+| > 100 km²  |        962 |       0.45 |        961 |       0.35 |
+| Total      |     215547 |     100    |     274418 |     100    |
+
 
 
 ## RGI generation workflow
