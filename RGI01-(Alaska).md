@@ -1,20 +1,23 @@
 ## Outlines
 
-Same outlines as in RGI6.
+Equivalent to RGI6, except:
+- in Kenai where we use a new inventory
+- a group of glaciers we forgot in previous versions
+- Northernmost glacier
 
 ![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI01/isrgi6_map.png?maxAge=2592001)
 
-| subm_id       | 624                                                                                       | 756                                                                                       | 766    |
-|:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|:-------|
-| N             | 27104                                                                                     | 3                                                                                         | 42     |
-| A             | 86717.5                                                                                   | 7.1                                                                                       | 10.7   |
-| analysts      | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | McNabb |
-| submitters    | Cogley                                                                                    | Bolch                                                                                     | McNabb |
-| release_date  | 2015                                                                                      | 2021                                                                                      | 2020   |
-| geog_area     | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                    | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                    | Alaska |
-| src_date_mode | 2010                                                                                      | 2010                                                                                      | 1999   |
-| src_date_min  | 2000                                                                                      | 2010                                                                                      | 1999   |
-| src_date_max  | 2011                                                                                      | 2010                                                                                      | 1999   |
+| subm_id       | 624                                                                                       | 756                                                                                       | 766    | 810                                                                                             |
+|:--------------|:------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|:-------|:------------------------------------------------------------------------------------------------|
+| N             | 26770                                                                                     | 3                                                                                         | 42     | 424                                                                                             |
+| A             | 86458.7                                                                                   | 7.1                                                                                       | 10.7   | 277.6                                                                                           |
+| analysts      | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley | McNabb | Beedle, Berthier, Bolch, Burgess, Cogley, Forster, Giffen, Hall, Kienholz, LeBris, Manley, Paul |
+| submitters    | Cogley                                                                                    | Bolch                                                                                     | McNabb | Paul                                                                                            |
+| release_date  | 2015                                                                                      | 2021                                                                                      | 2020   | 2023                                                                                            |
+| geog_area     | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                    | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                    | Alaska | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS                          |
+| src_date_mode | 2010                                                                                      | 2010                                                                                      | 1999   | 2007                                                                                            |
+| src_date_min  | 2000                                                                                      | 2010                                                                                      | 1999   | 2000                                                                                            |
+| src_date_max  | 2011                                                                                      | 2010                                                                                      | 1999   | 2007                                                                                            |
 
 
 The 756 inventory are outlines that needed correction in GLIMS (i.e. same data). The 766 inventory are new outlines for [previously uncharted glaciers](https://github.com/GLIMS-RGI/rgi7_scripts/issues/41).
