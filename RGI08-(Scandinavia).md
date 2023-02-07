@@ -2,23 +2,24 @@
 
 Same outlines as in RGI6 (in Northern Norway new outlines were available, but we decided to not update the old ones for consistency).
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI08/isrgi6_map.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI08/isrgi6_map.png?maxAge=2592001)
 
-| subm_id       | 362     | 363     | 364     | 365     | 611                  | 758                                                                    |
-|:--------------|:--------|:--------|:--------|:--------|:---------------------|:-----------------------------------------------------------------------|
-| N             | 151     | 105     | 9       | 4       | 3142                 | 2                                                                      |
-| A             | 176.1   | 68.0    | 2.8     | 0.9     | 2674.9               | 26.8                                                                   |
-| analysts      | Hansson | Hansson | Hansson | Hansson | Andreassen, Winsvold | Andreassen, Brown, Hansson, Maussion, Winsvold                         |
-| submitters    | Brown   | Brown   | Brown   | Brown   | Winsvold             | Maussion                                                               |
-| release_date  | 2005    | 2005    | 2005    | 2005    | 2012                 | 2021                                                                   |
-| geog_area     | Sweden  | Sweden  | Sweden  | Sweden  | Norway               | Randolph Glacier Inventory; Umbrella RC for merging the RGI into GLIMS |
-| src_date_mode | 2002    | 2002    | 2002    | 2002    | 2006                 | 2002                                                                   |
-| src_date_min  | 2002    | 2002    | 2002    | 2002    | 1999                 | 2002                                                                   |
-| src_date_max  | 2002    | 2002    | 2002    | 2002    | 2006                 | 2002                                                                   |
+| subm_id       | 611                  | 812                   |
+|:--------------|:---------------------|:----------------------|
+| N             | 3142                 | 269                   |
+| A             | 2674.9               | 273.0                 |
+| analysts      | Andreassen, Winsvold | Brown, Frank, Hansson |
+| submitters    | Winsvold             | Frank                 |
+| release_date  | 2012                 | 2023                  |
+| geog_area     | Norway               | Sweden                |
+| src_date_mode | 2006                 | 2002                  |
+| src_date_min  | 1999                 | 1999                  |
+| src_date_max  | 2006                 | 2002                  |
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI08/inventory_map.png?maxAge=2592000)
 
-![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI08/date_hist.png?maxAge=2592000)
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI08/inventory_map.png?maxAge=2592001)
+
+![image](https://cluster.klima.uni-bremen.de/~fmaussion/misc/rgi7_data/l3_rgi7a_plots/RGI08/date_hist.png?maxAge=2592001)
 
 ## Known issues in 7a
 
